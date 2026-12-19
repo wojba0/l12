@@ -1,2 +1,2 @@
-# l12
-`12`
+ucieczka przycisków w html 
+easy edit zasady to złap 10 jarzynek
