@@ -8,31 +8,27 @@
 
 <body>
   <div id="game-container">
-    <p id="score">zebrane jażynki: 0</p>
-    <button id="run-btn" aria-label="Zbierz: Marchewka">
-      <svg id="vegetable-icon" class="carrot-icon" viewBox="0 0 120 150" role="img" aria-label="Marchewka">
+    <p id="score">zebrane jeżynki: 0</p>
+    <button id="run-btn" aria-label="Zbierz: Jeżyna">
+      <svg id="vegetable-icon" class="vegetable-icon" viewBox="0 0 120 150" role="img" aria-label="Jeżyna">
         <defs>
-          <linearGradient id="carrot-fill" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#ffb347"/>
-            <stop offset="0.55" stop-color="#ff7f32"/>
-            <stop offset="1" stop-color="#e85d04"/>
+          <linearGradient id="vegetable-fill" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#7d4aa8"/>
+            <stop offset=".55" stop-color="#4f2375"/>
+            <stop offset="1" stop-color="#28103d"/>
           </linearGradient>
-          <filter id="carrot-shadow" x="-30%" y="-20%" width="160%" height="160%">
-            <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#b94a00" flood-opacity=".35"/>
-          </filter>
         </defs>
-        <g filter="url(#carrot-shadow)">
-          <path d="M60 42C35 42 21 51 24 72c3 22 19 56 36 70 17-14 33-48 36-70 3-21-11-30-36-30z" fill="url(#carrot-fill)" stroke="#d95f00" stroke-width="3"/>
-          <path d="M37 76c9 5 37 5 46 0" fill="none" stroke="#df6411" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-          <path d="M41 95c7 4 31 4 38 0" fill="none" stroke="#df6411" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-          <path d="M48 112c5 3 19 3 24 0" fill="none" stroke="#df6411" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-          <path d="M60 45C52 27 43 16 30 9c-1 16 7 29 30 36z" fill="#4f9f2f"/>
-          <path d="M60 45C60 24 66 10 77 4c7 15 1 31-17 41z" fill="#70b83b"/>
-          <path d="M60 45c12-16 27-22 43-19-7 15-20 24-43 19z" fill="#61a933"/>
-          <path d="M61 44c-1-10-2-19-1-28" fill="none" stroke="#397a24" stroke-width="3" stroke-linecap="round"/>
+        <g>
+          <path d="M60 24C48 11 34 10 24 16c10 8 18 16 36 8zM60 24c12-13 27-14 37-8-11 8-20 16-37 8z" fill="#55a63a"/>
+          <circle cx="60" cy="45" r="16" fill="url(#vegetable-fill)" stroke="#32164a" stroke-width="2"/>
+          <circle cx="42" cy="57" r="14" fill="url(#vegetable-fill)" stroke="#32164a" stroke-width="2"/>
+          <circle cx="78" cy="57" r="14" fill="url(#vegetable-fill)" stroke="#32164a" stroke-width="2"/>
+          <circle cx="60" cy="69" r="15" fill="url(#vegetable-fill)" stroke="#32164a" stroke-width="2"/>
+          <circle cx="35" cy="78" r="12" fill="url(#vegetable-fill)" stroke="#32164a" stroke-width="2"/>
+          <circle cx="85" cy="78" r="12" fill="url(#vegetable-fill)" stroke="#32164a" stroke-width="2"/>
+          <circle cx="60" cy="91" r="13" fill="url(#vegetable-fill)" stroke="#32164a" stroke-width="2"/>
         </g>
       </svg>
-      <span class="run-label">jażynki</span>
     </button>
   </div>
   <script src="script.js"></script>
